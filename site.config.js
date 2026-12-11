@@ -51,7 +51,7 @@ window.SITE = {
       status: "coming-soon",
       page: "macdiag/",
       price: "",       // TODO: set when pricing is decided, then status: "available"
-      version: "0.1",
+      version: "0.4",
       buyUrl: "#",      // TODO: checkout link
       downloadUrl: "#", // TODO: link to the .pkg
     },
